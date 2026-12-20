@@ -1,6 +1,9 @@
 {
   "private": true,
   "type": "module",
+  "imports": {
+    "#tailwind.css": "./tailwind.css"
+  },
   "scripts": {
     "dev": "maizzle serve",
     "build": "maizzle build",
